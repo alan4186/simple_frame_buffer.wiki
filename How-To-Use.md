@@ -1,0 +1,1 @@
+This project functions as a composite video to VGA converter.
