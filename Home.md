@@ -1,0 +1,3 @@
+Welcome to the simple_frame_buffer wiki!
+
+This project aims to implement a frame buffer on an FPGA to allow some simple image processing and editing.  The goal of this project was to create a system capable of passing out a video signal while overlaying an arbitrary shape on the image.  In this project a gray square is used as an arbitrary element to add to the image.  Eventually this frame buffer will be used to in my senior design class (ECE448/449) to preform [character detection in hardware](https://github.com/alan4186/Hardware-CNN).
