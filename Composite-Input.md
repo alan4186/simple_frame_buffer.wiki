@@ -7,3 +7,6 @@ The DE2-115 includes a composite video ADC that converts the signal to a 16 bit 
 
 ## Outputs from the Composite Video Module
 The module that processes the composite video converts the 8 bit bus into a 16 bit bus so the logic that uses the video data does not need to wait 2 clock cycles to receive a full pixel's worth of data.  The module also has a 'data valid' signal named `dval` that indicates that the data on the 16 bit bus is ready.  The data is not ready every clock cycle because the ACD outputs a 720x400 signal while the frame buffer and VGA monitor expect a 640x480 signal.  The Altera demo design also handles some of the down sampling in the models called `DIV.v`.  This downsampling is not perfect though and leads to the vertical black lines on the screen that are spaced out by about 1cm.
+
+### Relevant Sources
+Terasic. (2012, May 23). DE2 TV Decoder (Version 2.0) [Computer software]. Retrieved April 21, 2016.
