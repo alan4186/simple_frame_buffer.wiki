@@ -1,1 +1,4 @@
-processing
+The image processing for this project is simple and consists of overlaying a 8x8pixel gray square at an arbitrary address in the frame buffer.  To do this a filter is used to determine if the frame buffer is writing to the address of the gray square.  A multiplexor is controlled by 8 comparators, one for each line in the square.  Only 8 comparators are needed because the three least significant bits of the address are ignored since each case would yield the same `true` result.
+If one of the comparators returns `true`, a constant gray value is passed through the multiplexor.  If none of the comparators return `true` then the composite input data is passed through the multiplexor and into the frame buffer.  A netlist for the image processing can be seen in the image below.
+
+IMAGE PROCESSING NETLIST
