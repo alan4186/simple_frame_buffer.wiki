@@ -1,1 +1,3 @@
-vga description
+The VGA output works by controlling horizontal and vertical sync signals that indicate the start of a new line or frame.  Counters are used to determine when these signals should be high or low.  A pixel clock of 25.175Mhz indicates when the red, green and blue data outputs should be read by the VGA DAC on the DE2-115.  Because the frame buffer only has enough memory for grayscale, the red, green and blue data outputs are all connected to the same 8 bit bus. 
+
+VGA NETLIST
