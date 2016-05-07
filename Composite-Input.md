@@ -1,6 +1,6 @@
 The composite video input modules used were taken from the Altera Demo in the sample code directory.  Their functionality was not changed.  The differences in the designs involve what and how these modules are connected to the rest of the design.  Even though I did not create the modules to process the composite input, I will describe them here.  
 
-COMPOSITE INPUT CABLE
+<img src=https://github.com/alan4186/simple_frame_buffer/blob/master/images/composite.jpg width="250" height="334" />
 
 ## Inputs from the ADC
 The DE2-115 includes a composite video ADC that converts the signal to a 16 bit video signal.  The chip has an 8 bit output bus and outputs the video signal one byte at a time.  The ADC includes horizontal and vertical sync signals similar to the ones used by the VGA module except here the signals are input to the FPGA rather than output.  To understand these Sync signals, pleas read the [VGA Output](https://github.com/alan4186/simple_frame_buffer/wiki/VGA-Output) page of the wiki, where the signals are described in more detail.
