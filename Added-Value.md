@@ -1,3 +1,7 @@
+# What I Did
+For this project I used some parts of Altera's TV decoder demo.  Specifically I used the modules that convert the Sync signals and 8 bit bus into a 16 bit bus with a ready signal.  I designed my own ram using Altera's megafunction and implemented the VGA control to output video. I used the top level module from the Altera demo, called `DE2_115_TV.v`, as a template to wire together all of my modules.  The module instantiations I reuse from the demo are unchanged but the modules I created are added into the template while the unused modules and ports are deleted to make the file neater.  I also create my own Image processing module to change the video stream in real time by adding a gray box to an arbitrary location on the frame buffer.  The differences between my design and the demo design are described in detail below.
+
+# Differences Between this Project and Altera's Demo
 My design has some key differences from the Altera demo that this project borrowed some sample code from.  The major differences include area, of-chip resources and image processing.  Each of these differences is described in the sections below.
 
 ## Area
