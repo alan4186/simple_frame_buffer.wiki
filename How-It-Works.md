@@ -1,5 +1,8 @@
+The detailed description of this project is spread out over several pages, separated by topic. A table of contents with links to these pages is below
 ## Table of Contents
-
+1. [VGA Output]
+2. [Composite Input]
+3. 
 
 
 
