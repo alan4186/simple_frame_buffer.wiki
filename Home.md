@@ -8,9 +8,9 @@ The `Reference_and_Sample_code/` directory contains the example files provided w
 ## Table of Contents
 1. Home
 2. [How It Works](https://github.com/alan4186/simple_frame_buffer/wiki/How-It-Works)  
-  A. [VGA Output](https://github.com/alan4186/simple_frame_buffer/wiki/VGA-Output) 
-  B. [Composite Input](https://github.com/alan4186/simple_frame_buffer/wiki/Composite-Input)
-  C. [Image Processing and Frame Buffer](https://github.com/alan4186/simple_frame_buffer/wiki/Image-Processing-and-Frame-Buffer)
+  a. [VGA Output](https://github.com/alan4186/simple_frame_buffer/wiki/VGA-Output)   
+  b. [Composite Input](https://github.com/alan4186/simple_frame_buffer/wiki/Composite-Input)  
+  c. [Image Processing and Frame Buffer](https://github.com/alan4186/simple_frame_buffer/wiki/Image-Processing-and-Frame-Buffer)  
 3. [Why Use the DE2-115](https://github.com/alan4186/simple_frame_buffer/wiki/Why-Use-the-DE2-115)
 4. [How To Use](https://github.com/alan4186/simple_frame_buffer/wiki/How-To-Use)
 5. [Added Value](https://github.com/alan4186/simple_frame_buffer/wiki/Added-Value)
