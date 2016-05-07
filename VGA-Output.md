@@ -16,3 +16,8 @@ The VGA chip accepts RGB data inputs.  Each color channel is 8 bits wide.  Becau
 
 ## Pixel Clock
 The clock input to the VGA chip varies depending on the resolution of the display.  The clock determines the update rate for each pixel.  For the 640x480 output resolution used in this project the clock is set to 25.175Mhz.
+
+
+### Relevant Sources
+Second LTD. (2008). VGA Signal 640 x 480. Retrieved May 1, 2016.
+
