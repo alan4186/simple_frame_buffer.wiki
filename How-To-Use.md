@@ -3,14 +3,14 @@ This project can function as a composite video to VGA converter.  Due to memory 
 ## Input Source
 The input must be a composite video signal, thats the yellow coaxial cable found on older cameras, TVs and DVD players.
 
-COAX PICTURE
+<img src=https://github.com/alan4186/simple_frame_buffer/blob/master/images/composite.jpg width="250" height="334" />
 
 The DE2-115 FPGA has one composite video input.  Plug in the yellow input cable into the FPGA.  In my experience, programming the FPGA while the video input source was on worked best.  Otherwise, the FPGA may not recognize the input source.  This was an issue present in Altera's demo design too. I believe it relates to settings on the composite video ADC on the FPGA and not the verilog design itself.
 
 ## Output Source
 The FPGA outputs a VGA signal at 640 x 480 pixels at 60Hz.  After the composite input is connected, connect the FPGA to a VGA monitor.  The VGA is more flexible than the composite input, the monitor does not need to be on when the FPGA is turned on or programmed.
 
-VGA PICTURE
+<img src=https://github.com/alan4186/simple_frame_buffer/blob/master/images/vga.jpg width="250" height="334" />
 
 ## Upload the Design
 Now that the video cables are connected the FPGA can be programed.  Use Quartus ii to synthesize the design and upload the `.sof` file generated in the `output_files/` directory with the program button in Quartus ii.
