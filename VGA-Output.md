@@ -13,3 +13,9 @@ This signal is set  low each time a new line begins.  As soon as the sync pulse 
 ## Vertical Sync
 The vertical sync signal indicates the end of one frame and the start of another.  There are several lines in the porch at the start of the frame.  During these lines no data from the frame buffer is output to the display as the data would not be visible.  Once the porch lines are output, the horizontal line buffer starts to fill and output data for the frame.
 
+## Red, Green, and Blue Data
+The VGA chip accepts RGB data inputs.  Each color channel is 8 bits wide.  Because the frame buffer is in grayscale, each color changes is connected to the same 8 bit bus, which creates a grayscale output.
+
+## Pixel Clock
+The clock input to the VGA chip varies depending on the resolution of the display.  The clock determines the update rate for each pixel.  For the 640x480 output resolution used in this project the clock is set to 25.175Mhz.
+
